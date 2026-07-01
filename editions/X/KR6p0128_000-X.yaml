@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6p0128/x/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 二林唱和詩
+  edition:
+    short: x
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/X/X62/X62n1210.xml
+    old_id: X62n1210
+hash: sha256:12775a5e7042f9776be24ba44d1dd571d94e581e44aea42927d2f79f95c8159a
