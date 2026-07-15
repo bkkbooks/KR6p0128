@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6p0128/v1
 canonical_location: https://kanripo.org/bkk/KR6p0128/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 二林唱和詩
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6p0128_000.yaml, hash: 'sha256:12775a5e7042f9776be24ba44d1dd571d94e581e44aea42927d2f79f95c8159a'}
-  - {seq: 1, filename: KR6p0128_001.yaml, hash: 'sha256:a98fab669771be253bef8ac68960f7445c815e15c8d6ff38326494984bbcef7b'}
+  - {seq: 1, filename: KR6p0128_001.yaml, hash: 'sha256:091e413d06a832479dc245ee07d9ad10fdbd17a1313642107b93391597d53bc9'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6p0128_000.markers.yaml, hash: 'sha256:cb006528f3652f055479e448c202c60c886e4a1e7cf2f2ef9f33baaab59fb2eb'}
-  - {seq: 1, role: markers, filename: assets/KR6p0128_001.markers.yaml, hash: 'sha256:28c39ef2c056b9030a304d8a5323b0dbc374d2afbad9b72c8144ab96eb184287'}
+  - {seq: 1, role: markers, filename: assets/KR6p0128_001.markers.yaml, hash: 'sha256:e1cf72f90e58cb48767a329d0603564a11703bf6bf9f7c706d50b2a95dcac3ff'}
 table_of_contents:
 - ref:
     seq: 1
@@ -107,4 +107,7 @@ table_of_contents:
   label: No. 1210-A 二林唱和詩䟦
   type: mulu
   level: 1
-hash: sha256:f7557603ad320d747f0123783b0373a2cd4be3dcf276ca992a9d55da1bf2c01f
+hash: sha256:7306eb8a486658bd9d3790938e97a72c731029283df92ad280d28ea7cca869f5
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
